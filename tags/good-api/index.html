@@ -153,12 +153,15 @@ if (!doNotTrack) {
   <body class="text-black duration-200 ease-out dark:text-white">
     <style>
   .jona-bar { display: flex; align-items: center; justify-content: center; gap: .75rem; height: 4rem; padding: 0 1rem; overflow: hidden; background: #5b3fd6; color: #fff; font-size: .95rem; line-height: 1.3; }
-  .jona-bar img { width: 4.25rem; height: 4.25rem; margin-top: .75rem; flex: none; }
+  .jona-pair { display: flex; flex: none; }
+  .jona-bar img { width: 4.25rem; height: 4.25rem; margin-top: .75rem; }
+  .jona-bar img + img { margin-left: -.75rem; }
+  @media (max-width: 30rem) { .jona-bar { font-size: .9rem; } .jona-bar img { width: 3.25rem; height: 3.25rem; } }
   .jona-bar b { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
   .jona-bar:hover b { text-decoration-thickness: 2px; }
 </style>
 <a class="jona-bar" href="https://stickers.shima.dev/">
-  <img src="https://shima.dev/jona/16-popcorn_hu3f7daf69b7cb1353f80f0f39b769fe37_42588_160x0_resize_q85_h2_box_2.webp" width="160" height="160" alt="" />
+  <span class="jona-pair"><img src="https://shima.dev/jona/16-popcorn_hu3f7daf69b7cb1353f80f0f39b769fe37_42588_160x0_resize_q85_h2_box_2.webp" width="160" height="160" alt="" /><img src="https://shima.dev/drama-queen/01-drama-queen_hu481f11c2dcd514ee64af81bd3ae8d01d_48336_160x0_resize_q85_h2_box_2.webp" width="160" height="160" alt="" /></span>
   <span>Free stickers for Telegram, WhatsApp and more. <b>Get them →</b></span>
 </a>
 
