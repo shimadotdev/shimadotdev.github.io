@@ -151,14 +151,14 @@ if (!doNotTrack) {
 </head>
 
   <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
+    
+<header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
   <div class="relative z-50 mr-auto flex items-center">
     <a
       class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
       href="https://shima.dev/"
       >Shima Dot Dev Blog</a
     >
-    
   </div>
 
   <div
@@ -205,11 +205,6 @@ if (!doNotTrack) {
       setDark(event.matches);
     });
 
-    
-    const btnDark = document.querySelector('.btn-dark');
-    btnDark.addEventListener('click', () => {
-      setDark(localStorage.getItem('dark') !== 'true');
-    });
   </script>
 
   <div
@@ -247,6 +242,32 @@ if (!doNotTrack) {
     
   </div>
 </header>
+<style>
+  .jona-wrap { max-width: 48rem; margin: 1.5rem auto 0; padding: 0 2rem; }
+  .jona-card { overflow: hidden; border-radius: 1.25rem; background: #5b3fd6; color: #fff; text-align: center; }
+  .jona-text { padding: 2rem 1.5rem 0; }
+  .jona-card h2 { font-size: 1.75rem; font-weight: 700; line-height: 1.2; }
+  .jona-card p { margin-top: .5rem; }
+  .jona-btn { display: inline-block; margin-top: 1.25rem; padding: .5rem 1.5rem; border-radius: 2rem; background: #fff; color: #3d25a8; }
+  .jona-btn:hover { text-decoration: underline; }
+  .jona-row { display: flex; justify-content: center; margin: 1rem .25rem 0; }
+  .jona-row img { width: 21.5%; min-width: 0; height: auto; margin: 0 -1%; }
+  .jona-row img:nth-child(odd) { transform: translateY(14%) rotate(-3deg); }
+  .jona-row img:nth-child(even) { transform: translateY(9%) rotate(3deg); }
+</style>
+<div class="jona-wrap">
+  <section class="jona-card" aria-labelledby="jona-title">
+    <div class="jona-text">
+      <h2 id="jona-title">Free stickers</h2>
+      <p>For Telegram, WhatsApp and more.</p>
+      <a class="jona-btn" href="https://stickers.shima.dev/">Get the stickers</a>
+    </div>
+    <div class="jona-row" aria-hidden="true">
+      <img src="https://shima.dev/jona/02-laughing_hu723f6b9fc294063670140b6b17c1334e_38026_320x0_resize_q85_h2_box_2.webp" width="320" height="320" alt="" /><img src="https://shima.dev/jona/12-sunglasses_hu6060cfe7489589f956269a940804315b_44924_320x0_resize_q85_h2_box_2.webp" width="320" height="320" alt="" /><img src="https://shima.dev/jona/16-popcorn_hu3f7daf69b7cb1353f80f0f39b769fe37_42588_320x0_resize_q85_h2_box_2.webp" width="320" height="320" alt="" /><img src="https://shima.dev/jona/15-laptop_huf3a9bd217c8a930703d9027e593befd1_36510_320x0_resize_q85_h2_box_2.webp" width="320" height="320" alt="" /><img src="https://shima.dev/jona/01-love_hu3c1dbda7a80b1b91ee05d48e892da7d9_36704_320x0_resize_q85_h2_box_2.webp" width="320" height="320" alt="" />
+    </div>
+  </section>
+</div>
+
 
 
     <main
@@ -276,12 +297,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Exploring Go: Movicall CLI App</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Exploring Go: Movicall CLI App</h2>
   <time class="text-sm antialiased opacity-60"
     >Jun 3, 2024</time
   >
+  
   <p class="mt-3 antialiased opacity-80">Movicall started as a learning project to get hands-on experience with Go. It is a CLI app designed for searching movies and TV shows by their name.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/moviecall-cli-golang-package/">Exploring Go: Movicall CLI App</a>
 </section>
 
@@ -291,12 +313,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Iran Regions Laravel Package</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Iran Regions Laravel Package</h2>
   <time class="text-sm antialiased opacity-60"
     >May 20, 2024</time
   >
+  
   <p class="mt-3 antialiased opacity-80">IranRegions is a Laravel package offering comprehensive Iranian province and city data, including geolocation coordinates and calling codes. Ideal for Laravel developers, it simplifies the management of location-based information within applications.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/iran-regions-laravel-package/">Iran Regions Laravel Package</a>
 </section>
 
@@ -306,12 +329,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">SSH connection to GitLab with more than one user account.</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">SSH connection to GitLab with more than one user account.</h2>
   <time class="text-sm antialiased opacity-60"
     >Feb 3, 2021</time
   >
+  
   <p class="mt-3 antialiased opacity-80">When switching from a personal to a company GitLab account, facing an SSH key conflict can occur. This article guides you in creating a new key for smooth connections to both accounts.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/gitlab-ssh-multiple-users/">SSH connection to GitLab with more than one user account.</a>
 </section>
 
@@ -321,12 +345,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: Dockerfile, Image and Container</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: Dockerfile, Image and Container</h2>
   <time class="text-sm antialiased opacity-60"
     >Sep 2, 2018</time
   >
+  
   <p class="mt-3 antialiased opacity-80">This article serves as a hands-on guide to Docker, covering Dockerfile creation, Docker Compose configuration, and setting up PHP, Nginx, and MySQL containers.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/docker-image-container/">Docker Guide for Beginners: Dockerfile, Image and Container</a>
 </section>
 
@@ -336,12 +361,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: Keywords in Docker</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: Keywords in Docker</h2>
   <time class="text-sm antialiased opacity-60"
     >Aug 21, 2018</time
   >
+  
   <p class="mt-3 antialiased opacity-80">This article offers a beginner-friendly guide to Docker, covering core concepts such as the Docker Engine, Dockerfile, images, and containers. It explains the roles of volumes and the Union File System in Docker&#39;s architecture.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/docker-keywords/">Docker Guide for Beginners: Keywords in Docker</a>
 </section>
 
@@ -351,12 +377,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: What is Docker?</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Docker Guide for Beginners: What is Docker?</h2>
   <time class="text-sm antialiased opacity-60"
     >Aug 4, 2018</time
   >
+  
   <p class="mt-3 antialiased opacity-80">In recent years, we have frequently heard the name “Docker.” The following article is a simple and easy guide to familiarize beginners with Docker and its basic concepts, along with exercises. Join us on this journey.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/whats-docker/">Docker Guide for Beginners: What is Docker?</a>
 </section>
 
@@ -366,12 +393,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">How I Became a Superstar with a Telegram Bot!</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">How I Became a Superstar with a Telegram Bot!</h2>
   <time class="text-sm antialiased opacity-60"
     >May 2, 2018</time
   >
+  
   <p class="mt-3 antialiased opacity-80">This article is about my journey of creating a Telegram bot to leave a positive mark in a new workplace, aiming to make a lasting impression while simplifying the lives of my colleagues.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/telegram-bot/">How I Became a Superstar with a Telegram Bot!</a>
 </section>
 
@@ -381,12 +409,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Developer Lifestyle</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Developer Lifestyle</h2>
   <time class="text-sm antialiased opacity-60"
     >Jul 30, 2017</time
   >
+  
   <p class="mt-3 antialiased opacity-80">Right and Wrong Habits of developers. The article provides practical insights into maintaining a balanced and healthy routine.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/developer-lifestyle/">Developer Lifestyle</a>
 </section>
 
@@ -396,12 +425,13 @@ if (!doNotTrack) {
 
 <section class="relative my-10 first-of-type:mt-0 last-of-type:mb-0">
   
-  <h2 class="!my-0 pb-1 font-bold !leading-none">Developer Experience</h2>  
+  <h2 class="!my-0 pb-1 font-bold !leading-none">Developer Experience</h2>
   <time class="text-sm antialiased opacity-60"
     >Jul 21, 2017</time
   >
+  
   <p class="mt-3 antialiased opacity-80">The importance of Developer Experience (DX) in API development, emphasizing simplicity in understanding, usability, and support. It recommends steps like comprehensive documentation for an enhanced developer experience.</p>
-
+  
   <a class="absolute inset-0 text-[0]" href="https://shima.dev/posts/developer-experience/">Developer Experience</a>
 </section>
 
@@ -416,7 +446,7 @@ if (!doNotTrack) {
   class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
 >
   <div class="mr-auto">
-    &copy; 2024
+    &copy; 2026
     <a class="link" href="https://shima.dev/">Shima Dot Dev Blog</a>
   </div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
